@@ -1,0 +1,21 @@
+# ninja log v5
+0	47	1796306074439505612	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	d804514f2d5724a3
+0	47	1796306074439505612	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	d804514f2d5724a3
+47	14913	1796306089304869946	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	369816ef8990db57
+47	14913	1796306089304869946	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	369816ef8990db57
+14913	14925	0	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	5ae192e0e48ae97f
+14913	14925	0	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	5ae192e0e48ae97f
+14925	14936	1796306089328870520	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	d9fb004598ec975f
+14925	14936	1796306089328870520	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	d9fb004598ec975f
+14936	14948	1796306089340870806	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	ff4e7ba2f60659e1
+14936	14948	1796306089340870806	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	ff4e7ba2f60659e1
+14948	14959	1796306089351871069	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	91f5c28d2bf439a4
+14948	14959	1796306089351871069	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	91f5c28d2bf439a4
+14959	14974	1796306089365871404	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	964c9cc3c5771342
+14959	14974	1796306089365871404	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	964c9cc3c5771342
+14974	14987	1796306089378871715	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	3295cb6638e86239
+14974	14987	1796306089378871715	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	3295cb6638e86239
+14987	15002	1796306089394872097	CMakeFiles/imgui-populate-complete	92a1ea914491bd1c
+14987	15002	1796306089394872097	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	92a1ea914491bd1c
+14987	15002	1796306089394872097	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate-complete	92a1ea914491bd1c
+14987	15002	1796306089394872097	/home/filippovegor/compgraf3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	92a1ea914491bd1c
